@@ -130,3 +130,7 @@ You should see an IP address owned by your VPN provider.
 ```bash
 docker run --rm -it --network=container:openvpn-client alpine wget -qO - ifconfig.me
 ```
+
+## Runtime notes
+
+For environments that route traffic through a SOCKS proxy, set `DANTE_*` in `docker-compose.yml` before bringing the stack up.
